@@ -3,11 +3,11 @@
 <h1>Head Forcing: Long Autoregressive Video Generation via Head Heterogeneity</h1>
 
 <p>
-  <strong>Jiahao Tian</strong><sup>1</sup> &nbsp;&middot;&nbsp;
-  <strong>Yiwei Wang</strong><sup>2</sup> &nbsp;&middot;&nbsp;
-  <strong>Wei Cheng</strong><sup>3</sup> &nbsp;&middot;&nbsp;
-  <strong>Gang Yu</strong><sup>3</sup> &nbsp;&middot;&nbsp;
-  <strong>Chi Zhang</strong><sup>1&#9993;</sup>
+  <a href="https://scholar.google.com/citations?user=dKA-qXUAAAAJ"><strong>Jiahao Tian</strong></a><sup>1</sup> &nbsp;&middot;&nbsp;
+  <a href="https://wangywust.github.io/"><strong>Yiwei Wang</strong></a><sup>2</sup> &nbsp;&middot;&nbsp;
+  <a href="https://wchengad.github.io/"><strong>Wei Cheng</strong></a><sup>3</sup> &nbsp;&middot;&nbsp;
+  <a href="https://www.skicyyu.org/"><strong>Gang Yu</strong></a><sup>3</sup> &nbsp;&middot;&nbsp;
+  <a href="https://icoz69.github.io/"><strong>Chi Zhang</strong></a><sup>1&#9993;</sup>
 </p>
 
 <p>
