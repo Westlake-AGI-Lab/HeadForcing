@@ -1,0 +1,33 @@
+denoising_step_list:
+- 1000
+- 750
+- 500
+- 250
+warp_denoising_step: true
+num_frame_per_block: 3
+model_name: Wan2.1-T2V-1.3B
+wan_model_dir: wan_models/Wan2.1-T2V-1.3B
+
+model_kwargs:
+  local_attn_size: 21
+  timestep_shift: 5.0
+  anchor_frames: 3
+  local_history_frames: 1
+  memory_sink_frames: 1
+  b_fast: 3
+  b_epi: 4
+  tau_novel: 0.95
+  record_interval: 3
+  use_triton: true
+  head_profile_path: configs/head_profiles/self_forcing_profile.json
+
+data_path: prompts/demo.txt
+output_folder: videos/self_forcing_single
+inference_iter: -1
+num_output_frames: 240
+decode_chunk_size: 60
+use_ema: true
+seed: 100
+num_samples: 1
+context_noise: 0
+generator_ckpt: checkpoints/self_forcing_dmd.pt

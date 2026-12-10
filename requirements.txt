@@ -1,0 +1,15 @@
+torch
+torchvision
+triton
+flash-attn
+diffusers==0.31.0
+transformers>=4.49.0
+tokenizers>=0.20.3
+omegaconf
+peft
+tqdm
+ftfy
+regex
+sentencepiece
+einops
+av==13.1.0
