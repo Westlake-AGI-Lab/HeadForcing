@@ -19,6 +19,7 @@
 <p>
   <a href="https://arxiv.org/abs/2605.14487"><img src="https://img.shields.io/badge/AAAI-2027-4b44ce?style=flat-square" alt="AAAI 2027"></a>
   <a href="https://arxiv.org/abs/2605.14487"><img src="https://img.shields.io/badge/arXiv-2605.14487-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://jiahaotian-sjtu.github.io/headforcing.github.io/"><img src="https://img.shields.io/badge/Project-Page-0097e6?style=flat-square&logo=githubpages&logoColor=white" alt="Project Page"></a>
   <a href="https://github.com/JiahaoTian-sjtu/HeadForcing"><img src="https://img.shields.io/badge/Code-HeadForcing-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-2ea44f?style=flat-square" alt="License"></a>
 </p>
@@ -35,6 +36,7 @@
 
 ## News
 - **AAAI 2027**: *Head Forcing* has been accepted to **AAAI 2027**!
+- **Project Page**: Video demos and qualitative comparisons are available on our [Project Page](https://jiahaotian-sjtu.github.io/headforcing.github.io/).
 - **Code Release**: Official inference code, fused Triton kernels, and precomputed head profiles for **Self-Forcing** and **LongLive-1.3B** are now available.
 
 ## Highlights
